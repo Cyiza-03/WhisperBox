@@ -1,6 +1,4 @@
-package models;
 
-import services.ReportManager;
 import java.util.Scanner;
 
 public class Student extends User {

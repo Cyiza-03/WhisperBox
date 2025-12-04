@@ -1,6 +1,5 @@
-package models;
 
-import services.ReportManager;
+
 import java.util.Scanner;
 
 public class Admin extends User {

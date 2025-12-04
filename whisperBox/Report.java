@@ -1,5 +1,3 @@
-package models;
-
 public class Report {
     private static int count = 0;
     private int id;
